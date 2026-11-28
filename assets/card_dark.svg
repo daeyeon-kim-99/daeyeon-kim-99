@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="939" height="660" viewBox="0 0 939 660" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14">
+<rect x="0.5" y="0.5" width="938" height="659" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 32 V10.5 a10 10 0 0 1 10 -10 H928.5 a10 10 0 0 1 10 10 V32 Z" fill="#161b22" stroke="#30363d"/>
+<line x1="0.5" y1="32" x2="938.5" y2="32" stroke="#30363d"/>
+<circle cx="20" cy="16.0" r="5.5" fill="#ff5f57"/>
+<circle cx="38" cy="16.0" r="5.5" fill="#febc2e"/>
+<circle cx="56" cy="16.0" r="5.5" fill="#28c840"/>
+<text x="469.5" y="20.5" text-anchor="middle" fill="#6e7681" font-size="12">daeyeon@uw-madison: ~ — neofetch</text>
+<text x="28" y="72" fill="#8b9bb0" xml:space="preserve">
+<tspan x="28" y="72">               -#@@@@@%+.</tspan>
+<tspan x="28" y="90">              :@%#%####%#.</tspan>
+<tspan x="28" y="108">              =%*#**+*#*+:</tspan>
+<tspan x="28" y="126">               ---------:</tspan>
+<tspan x="28" y="144">                 .=---</tspan>
+<tspan x="28" y="162">                .:+===.</tspan>
+<tspan x="28" y="180">            .+%@@@#%##%@%#=</tspan>
+<tspan x="28" y="198">        -=-=#@@@@@@@@@@@@@#*=--:</tspan>
+<tspan x="28" y="216">       .--::.*%##%%####*++-.-:::</tspan>
+<tspan x="28" y="234">      .%*-.  -%##******+=+.  -=+*.</tspan>
+<tspan x="28" y="252">      #@*=:  :%##******+++   -##%+</tspan>
+<tspan x="28" y="270">     -*:::   .###******++=    --:=.</tspan>
+<tspan x="28" y="288">    +@%*=     #%##******+-     +#%@=</tspan>
+<tspan x="28" y="306">   :+=*%-     +#++++++==+:     +%*==.</tspan>
+<tspan x="28" y="324">   =%+-.        -#####*:        .=*#:</tspan>
+<tspan x="28" y="342">   #*=.      ..:#%#####*.        :**=</tspan>
+<tspan x="28" y="360">  =%-.     =##*%==------***+-     .+#:</tspan>
+<tspan x="28" y="378"> .%+.      ++=--        ++=--      :#*</tspan>
+<tspan x="28" y="396">.%#:       +*+=-       .+++=:       =%*.</tspan>
+<tspan x="28" y="414">##+.      .@@%#*       :@@%%+       :%%+</tspan>
+<tspan x="28" y="432">          .@@%%*       :@%%%+</tspan>
+<tspan x="28" y="450">          .@%%%*       :@%%%+</tspan>
+<tspan x="28" y="468">          .%###*       :%###+</tspan>
+<tspan x="28" y="486">          .*+++=       .++++=</tspan>
+<tspan x="28" y="504">          .**++=       .**++=</tspan>
+<tspan x="28" y="522">           +++==.      .*+==-</tspan>
+<tspan x="28" y="540">           ==--=.      .+---:</tspan>
+<tspan x="28" y="558">           :----        ----.</tspan>
+<tspan x="28" y="576">            :::         .::.</tspan>
+<tspan x="28" y="594">            =--:        ---:</tspan>
+<tspan x="28" y="612">           +%##+       .###*:</tspan>
+<tspan x="28" y="630">           ===--       .++==:</tspan>
+</text>
+<text x="405.2" y="72" xml:space="preserve">
+<tspan x="405.2" y="72" fill="#8fb5de" font-weight="bold">daeyeon@uw-madison</tspan>
+<tspan x="405.2" y="90" fill="#3d4652">────────────────────────────────────────────────────────────</tspan>
+<tspan x="405.2" y="108" fill="#8fb5de">Role</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">........................... </tspan><tspan fill="#dce3ea">CS Honors · UW–Madison '27</tspan>
+<tspan x="405.2" y="126" fill="#8fb5de">Lab</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">............................. </tspan><tspan fill="#dce3ea">Prediction and Action Lab</tspan>
+<tspan x="405.2" y="144" fill="#8fb5de">Advisor</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">................................ </tspan><tspan fill="#dce3ea">Prof. Josiah Hanna</tspan>
+<tspan x="405.2" y="162" fill="#8fb5de">Team</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">......................... </tspan><tspan fill="#dce3ea">BadgerBots · RL subteam lead</tspan>
+<tspan x="405.2" y="180" fill="#8fb5de">Robot</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">................................. </tspan><tspan fill="#dce3ea">Booster K1 humanoid</tspan>
+<tspan x="405.2" y="198" fill="#8fb5de">Focus</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">........................ </tspan><tspan fill="#dce3ea">data-efficient RL for robots</tspan>
+<tspan x="405.2" y="234" fill="#8fb5de">Research.Thesis</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">......... </tspan><tspan fill="#dce3ea">HOMER, variance-aware (37% → 68%)</tspan>
+<tspan x="405.2" y="252" fill="#8fb5de">Research.Vision</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">................. </tspan><tspan fill="#dce3ea">DINOv2/v3 for visual GCRL</tspan>
+<tspan x="405.2" y="270" fill="#8fb5de">Project.Startup</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">.................. </tspan><tspan fill="#dce3ea">RTOS · real-to-sim twins</tspan>
+<tspan x="405.2" y="288" fill="#8fb5de">Project.Web</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">....................... </tspan><tspan fill="#dce3ea">live K1 in your browser</tspan>
+<tspan x="405.2" y="324" fill="#8fb5de">Languages</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">............................... </tspan><tspan fill="#dce3ea">Python, C++, Java</tspan>
+<tspan x="405.2" y="342" fill="#8fb5de">ML</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">........................................... </tspan><tspan fill="#dce3ea">PyTorch, JAX</tspan>
+<tspan x="405.2" y="360" fill="#8fb5de">Sim</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">............................ </tspan><tspan fill="#dce3ea">MuJoCo, Isaac Lab, Habitat</tspan>
+<tspan x="405.2" y="396" fill="#8fb5de" font-weight="bold">- Contact </tspan><tspan fill="#3d4652">──────────────────────────────────────────────────</tspan>
+<tspan x="405.2" y="414" fill="#8fb5de">Homepage</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">......................... </tspan><tspan fill="#dce3ea">daeyeon-kim-99.github.io</tspan>
+<tspan x="405.2" y="432" fill="#8fb5de">Email</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">.............................. </tspan><tspan fill="#dce3ea">daeyeonkim34@gmail.com</tspan>
+<tspan x="405.2" y="468" fill="#8fb5de" font-weight="bold">- Highlights </tspan><tspan fill="#3d4652">───────────────────────────────────────────────</tspan>
+<tspan x="405.2" y="486" fill="#8fb5de">RoboCup Asia-Pacific 2026</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">....................... </tspan><tspan fill="#dce3ea">4th place</tspan>
+<tspan x="405.2" y="504" fill="#8fb5de">RoboCup 2026</tspan><tspan fill="#dce3ea">: </tspan><tspan fill="#3d4652">.............................. </tspan><tspan fill="#dce3ea">Humanoid League</tspan>
+</text>
+<rect x="405.2" y="529" width="25.3" height="15" fill="#ff7b72"/>
+<rect x="430.5" y="529" width="25.3" height="15" fill="#ffa657"/>
+<rect x="455.8" y="529" width="25.3" height="15" fill="#e3b341"/>
+<rect x="481.1" y="529" width="25.3" height="15" fill="#7ee787"/>
+<rect x="506.4" y="529" width="25.3" height="15" fill="#56d4dd"/>
+<rect x="531.6" y="529" width="25.3" height="15" fill="#79c0ff"/>
+<rect x="556.9" y="529" width="25.3" height="15" fill="#8fb5de"/>
+<rect x="582.2" y="529" width="25.3" height="15" fill="#d2a8ff"/>
+</svg>

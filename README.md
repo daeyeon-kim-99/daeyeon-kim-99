@@ -12,11 +12,6 @@
 <a href="https://pages.cs.wisc.edu/~jphanna/"><img src="https://img.shields.io/badge/Lab-Prediction_and_Action_Lab-2b3a4a?style=flat-square" /></a>
 <a href="https://pages.cs.wisc.edu/~jphanna/robocup.html"><img src="https://img.shields.io/badge/BadgerBots-RoboCup_Humanoid-C5050C?style=flat-square" /></a>
 
-<br><br>
-
-<a href="https://daeyeon-kim-99.github.io"><img src="assets/k1.jpg" width="520" alt="Booster K1 humanoid kicking a ball, simulated in MuJoCo" /></a><br>
-<sub>Booster K1 kicking with B-Human's RL policies, simulated live on <a href="https://daeyeon-kim-99.github.io">my homepage</a></sub>
-
 </div>
 
 ---
@@ -72,7 +67,7 @@ Four-person physical-AI startup. One site video becomes a robot-ready digital tw
 `3D Gaussian Splatting` · `Digital twins` · `Sim-to-real`
 
 ### 🌐 [Live K1 Homepage](https://daeyeon-kim-99.github.io)
-The robot above, running in your browser: B-Human's open-source walk and kick networks drive a Booster K1 at 50 Hz on MuJoCo compiled to WebAssembly. Click the field and it passes there. ([repo](https://github.com/daeyeon-kim-99/daeyeon-kim-99.github.io))
+A humanoid running in your browser: B-Human's open-source walk and kick networks drive a Booster K1 at 50 Hz on MuJoCo compiled to WebAssembly. Click the field and it passes there. ([repo](https://github.com/daeyeon-kim-99/daeyeon-kim-99.github.io))
 
 `MuJoCo (WASM)` · `three.js` · `JavaScript`
 
@@ -93,6 +88,4 @@ CS 566 Computer Vision. A heatmap pipeline for six lower-body joints from one RG
 
 <div align="center">
 <i>Let's build robots that learn.</i>
-<br><br>
-<sub>Image: walk & kick networks from the B-Human Code Release 2026 (includes software developed by B-Human, http://www.b-human.de) · K1 model © Booster Robotics (BSD-3-Clause)</sub>
 </div>

@@ -2,9 +2,9 @@
 
 <a href="https://daeyeon-kim-99.github.io">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card_light.svg">
-  <img alt="Daeyeon Kim: CS Honors student at UW–Madison in the Prediction and Action Lab (Prof. Josiah Hanna), RL subteam lead of BadgerBots, working on data-efficient reinforcement learning for robots." src="assets/card_dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-light.svg">
+  <img alt="Daeyeon Kim: CS Honors student at UW–Madison in the Prediction and Action Lab (Prof. Josiah Hanna), RL subteam lead of BadgerBots, working on data-efficient reinforcement learning for robots." src="assets/card-dark.svg" width="100%">
 </picture>
 </a>
 
